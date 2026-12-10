@@ -1,29 +1,24 @@
-Sistema FUT – Alfonso Ugarte
+# Sistema FUT - Alfonso Ugarte
 
-1. Descripción del proyecto
+Aplicacion web desarrollada para gestionar de manera organizada las solicitudes de Formularios Unicos de Tramite (FUT) de la Institucion Educativa N.° 20191 "Alfonso Ugarte", ubicada en San Vicente.
 
-El Sistema FUT – Alfonso Ugarte es una aplicación web desarrollada para gestionar de manera organizada las solicitudes de Formularios Únicos de Trámite (FUT) de la Institución Educativa N.° 20191 "Alfonso Ugarte", ubicada en San Vicente.
+Permite registrar solicitantes, gestionar tramites, consultar solicitudes y realizar el seguimiento de su estado.
 
-El sistema permite registrar solicitantes, gestionar trámites, consultar solicitudes y realizar el seguimiento de su estado.
+## Tecnologias
 
-2. Tecnologías utilizadas
+- Angular 20
+- TypeScript
+- HTML5
+- CSS3
+- Node.js
+- npm
+- Angular CLI
 
-Angular 20
+## Arquitectura
 
-TypeScript
+El frontend utiliza una arquitectura basada en funcionalidades (`Feature-Based`):
 
-HTML5
-
-CSS3
-
-Node.js 22
-
-Angular CLI
-
-3. Arquitectura del proyecto
-
-El frontend utiliza una arquitectura Feature-Based, organizada por funcionalidades para facilitar el mantenimiento y la escalabilidad.
-
+```text
 src/
 └── app/
     ├── core/
@@ -38,47 +33,62 @@ src/
     ├── app.component.ts
     ├── app.config.ts
     └── app.routes.ts
+```
 
-4. Requisitos previos
+## Requisitos previos
 
-Node.js
+- Node.js
+- npm
+- Angular CLI 20
+- Visual Studio Code
 
-npm
-
-Angular CLI 20
-
-Visual Studio Code
-
-5. Instalación
+## Instalacion
 
 Clonar el repositorio:
 
-git clone https://github.com/vallegrande/ASE252S3_T05-fe.git
+```bash
+git clone https://github.com/JimenaAburtoDev/frontend_ultimo.git
+cd frontend_ultimo
+```
 
-Ingresar al proyecto:
+Instalar las dependencias:
 
-cd ASE252S3_T05-fe
+```bash
+npm install
+```
 
-Instalar dependencias:
-
-# npm install
-
-6. Ejecución del proyecto
+## Ejecucion
 
 Iniciar el servidor de desarrollo:
 
-# ng serve
+```bash
+npm start
+```
 
-Abrir en el navegador:
+Abrir la aplicacion en:
 
+```text
 http://localhost:4200
+```
 
-7. Compilación
+## Compilacion
 
-Para generar la versión de producción:
+Generar la version de produccion:
 
-ng build
+```bash
+npm run build
+```
 
-8. Autoría
+Los archivos generados se guardan en `dist/`.
 
-Proyecto académico desarrollado para la Institución Educativa N.° 20191 "Alfonso Ugarte".
+## Pruebas
+
+Ejecutar las pruebas unitarias:
+
+```bash
+npm test
+```
+
+## Autoria
+
+Proyecto academico desarrollado para la Institucion Educativa N.° 20191 "Alfonso Ugarte".
