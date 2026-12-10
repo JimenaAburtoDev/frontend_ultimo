@@ -192,6 +192,7 @@ export class SolicitanteService {
             o['documentNumber'] ?? o['numeroDocumento'] ?? o['numero_documento'] ?? ''
         );
 
+        
         const nombres = String(
             o['firstNames'] ?? o['nombres'] ?? ''
         );

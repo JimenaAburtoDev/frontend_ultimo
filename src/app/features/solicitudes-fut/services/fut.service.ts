@@ -264,25 +264,26 @@ export class FutService {
         'nombreCompleto'
       ),
 
+      dni:
+        getString('dni', 'documentNumber') ||
+        getString('numeroDocumento'),
+
       email: getString(
         'email',
         'correo'
       ),
 
-      cellphone: getString(
-        'cellphone',
-        'celular'
-      ),
+      cellphone:
+        getString('cellphone', 'mobilePhone') ||
+        getString('celular'),
 
-      celular: getString(
-        'celular',
-        'cellphone'
-      ),
+      celular:
+        getString('celular', 'mobilePhone') ||
+        getString('cellphone'),
 
-      address: getString(
-        'address',
-        'domicilio'
-      ),
+      address:
+        getString('address', 'homeAddress') ||
+        getString('domicilio'),
 
       district: getString(
         'district',
